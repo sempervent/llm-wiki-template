@@ -101,8 +101,8 @@ Append-only chronological record. New entries go at the **bottom**. Heading form
 
 ---
 
-## [2027-01-01] refactor | Portfolio wave 2 — source→synthesis, ingest search, safe publishing
+## [2027-01-01] refactor | Handbook source→synthesis guide, ingest search, safe publishing
 
 - Handbook guide `docs/guides/source-to-synthesis.md`; consumer vs maintainer and safe publication in quickstart/publishing.
 - Ingest workflow leads with **ingest a PDF**; search boost + `test_handbook_search.py` for ranking gate.
-- README clone URL fixed for sempervent demo; `examples/` chain tests added.
+- README clone URL fixed for the public template; `examples/` chain tests added.
