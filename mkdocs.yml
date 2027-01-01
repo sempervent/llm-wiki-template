@@ -45,7 +45,11 @@ plugins:
 markdown_extensions:
   - admonition
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.tasklist:
@@ -56,9 +60,11 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Quickstart: quickstart.md
+  - Guides:
+      - guides/source-to-synthesis.md
   - Architecture: architecture.md
   - Workflows:
-      - workflows/ingest.md
+      - Ingest (PDF & evidence): workflows/ingest.md
       - workflows/query.md
       - workflows/lint.md
   - Conventions:

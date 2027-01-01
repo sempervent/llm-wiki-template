@@ -2,6 +2,15 @@
 
 Obsidian-first. **`just`** mirrors **`make`** (same names).
 
+## Who is this for?
+
+| Role | Start here after clone |
+|------|-------------------------|
+| **Consumer** (run your wiki) | `wiki/index.md` + [`guides/source-to-synthesis.md`](guides/source-to-synthesis.md) |
+| **Maintainer** (change the template) | This handbook + `AGENTS.md` + `make check` |
+
+## Setup steps
+
 | Step | Action |
 |------|--------|
 | 1 | **Use this template** on GitHub → new repo |

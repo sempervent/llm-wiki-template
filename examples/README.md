@@ -2,6 +2,8 @@
 
 These are tiny working specimens, not production content.
 
+Handbook walkthrough (text + PDF paths, validate, browse): `docs/guides/source-to-synthesis.md` (published on the template handbook site).
+
 They show a full mini chain:
 
 1. raw source in `examples/raw/processed/...`

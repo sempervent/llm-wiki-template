@@ -98,3 +98,18 @@ Append-only chronological record. New entries go at the **bottom**. Heading form
 - Moved `slugify_stem` / `yaml_escape_double_quoted` into `wiki_common.py`; `ingest_pdf.py` imports them.
 - Documented install + usage in `docs/workflows/ingest.md`, README, Obsidian ops, `AGENTS.md` scripts table, and ingest checklist.
 - Tests: `tests/test_ingest_pandoc.py` (mocked pandoc).
+
+---
+
+## [2027-01-01] refactor | Handbook source→synthesis guide, ingest search, safe publishing
+
+- Handbook guide `docs/guides/source-to-synthesis.md`; consumer vs maintainer and safe publication in quickstart/publishing.
+- Ingest workflow leads with **ingest a PDF**; search boost + `test_handbook_search.py` for ranking gate.
+- README clone URL fixed for the public template; `examples/` chain tests added.
+
+---
+
+## [2027-01-01] refactor | Handbook code fences and home page links
+
+- Pin `pymdown-extensions` so MkDocs superfences emit real code blocks with the locked Material build.
+- Enable Material mermaid custom fences; handbook home, task table, and read-order links use page titles.
