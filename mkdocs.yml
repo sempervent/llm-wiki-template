@@ -56,9 +56,11 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Quickstart: quickstart.md
+  - Guides:
+      - guides/source-to-synthesis.md
   - Architecture: architecture.md
   - Workflows:
-      - workflows/ingest.md
+      - Ingest (PDF & evidence): workflows/ingest.md
       - workflows/query.md
       - workflows/lint.md
   - Conventions:

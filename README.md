@@ -5,8 +5,9 @@
 ## First 10 minutes
 
 ```bash
-git clone https://github.com/YOUR_USER/YOUR_REPO.git
-cd YOUR_REPO
+# After "Use this template", substitute your fork URL for the clone line below.
+git clone https://github.com/sempervent/llm-wiki-template.git
+cd llm-wiki-template
 uv sync --all-groups
 ```
 

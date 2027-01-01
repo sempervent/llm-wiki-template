@@ -1,6 +1,24 @@
+---
+search:
+  boost: 10
+---
+
 # Ingest
 
-Add evidence to `raw/`, ground it in **`wiki/source-notes/`**, then **activate** into synthesis (do not leave knowledge trapped in source-notes).
+**Task:** **ingest a PDF**, Word file, or other evidence — add files to `raw/`, ground them in **`wiki/source-notes/`**, then **activate** into synthesis (do not leave knowledge trapped in source-notes).
+
+Walkthrough with specimens: [`guides/source-to-synthesis.md`](../guides/source-to-synthesis.md).
+
+## Ingest a PDF
+
+| Goal | Command | Output |
+|------|---------|--------|
+| Text only (fast) | `uv run python scripts/ingest_pdf.py raw/inbox/your-file.pdf` | `raw/processed/<year>/<slug>.md` |
+| Markdown + images (Obsidian) | `uv run python scripts/ingest_pandoc.py raw/inbox/scan.pdf` | `.md` + `<slug>_media/` |
+
+After capture: source-note → activate concept/analysis pages → update `wiki/index.md` → append `wiki/log.md` → `make validate`.
+
+Demo chain in-repo: `wiki/source-notes/pdf-ingest-demo.md` (open in the repo; not shipped in this handbook).
 
 ## Steps
 
@@ -17,6 +35,8 @@ Fast path when you only need page text (no figure extraction):
 ```bash
 uv run python scripts/ingest_pdf.py raw/inbox/your-file.pdf
 ```
+
+**Automated:** extraction path, frontmatter, processed file layout. **Review:** text quality, sensitive content before `git push`.
 
 ## PDF, Word, PowerPoint → Markdown + images (Obsidian)
 
